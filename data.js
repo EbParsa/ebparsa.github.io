@@ -20,13 +20,15 @@ window.SITE_DATA = {
     fa: 'کرج، ایران',
   },
   about: {
-    en: '17-year-old builder and concept designer from Iran. I spend my time crafting robotics simulations, lightweight web tools, and full-stack apps from scratch—focused on clean code, minimal dependencies, and simple interfaces.',
-    fa: 'سازنده و طراح کانسپت ۱۷ ساله از ایران. وقتم را صرف ساخت شبیه‌سازی‌های رباتیک، ابزارهای سبک وب و اپلیکیشن‌های فول‌استک از صفر می‌کنم؛ با تمرکز بر کد تمیز، کمترین وابستگی و رابط‌های کاربری ساده.',
+    en: '17-year-old independent builder, concept & graphic designer, and programmer from Iran. I spend my time crafting creative concepts, lightweight web tools, and full-stack apps from scratch—focused on clean code, minimal dependencies, and simple interfaces.',
+    fa: 'سازنده مستقل، طراح کانسپت و گرافیک و برنامه‌نویس ۱۷ ساله از ایران. وقتم را صرف طراحی ایده‌های خلاقانه، ابزارهای سبک وب و اپلیکیشن‌های فول‌استک از صفر می‌کنم؛ با تمرکز بر کد تمیز، کمترین وابستگی و رابط‌های کاربری ساده.',
   },
   ui: {
     en: {
       profilesTitle: 'Profiles',
       contactTitle: 'Contact',
+      showMore: 'Show more',
+      showLess: 'Show less',
       share: 'Share',
       shareTitle: 'Share Hub',
       copyLink: 'Copy Link',
@@ -46,6 +48,8 @@ window.SITE_DATA = {
     fa: {
       profilesTitle: 'پروفایل‌ها',
       contactTitle: 'راه‌های ارتباطی',
+      showMore: 'بیشتر',
+      showLess: 'کمتر',
       share: 'اشتراک‌گذاری',
       shareTitle: 'اشتراک‌گذاری هاب',
       copyLink: 'کپی لینک',
@@ -70,7 +74,6 @@ window.SITE_DATA = {
       platformFa: 'گیت‌هاب',
       handle: 'EbParsa',
       url: 'https://github.com/EbParsa',
-      featured: true,
     },
     {
       id: 'linkedin',

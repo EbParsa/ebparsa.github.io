@@ -215,6 +215,7 @@
     var headlineEl = document.getElementById('profile-headline');
     var locationEl = document.getElementById('profile-location');
     var aboutEl = document.getElementById('profile-about');
+    var aboutToggleEl = document.getElementById('about-toggle');
     var avatarEl = document.getElementById('avatar');
     var profilesTitleEl = document.getElementById('profiles-heading');
     var contactTitleEl = document.getElementById('contact-heading');
@@ -230,6 +231,11 @@
     if (headlineEl) headlineEl.textContent = data.headline[lang];
     if (locationEl) locationEl.textContent = data.location[lang];
     if (aboutEl) aboutEl.textContent = data.about[lang];
+    if (aboutToggleEl && aboutEl) {
+      var expanded = !aboutEl.classList.contains('is-clamped');
+      aboutToggleEl.textContent = expanded ? t.showLess : t.showMore;
+      aboutToggleEl.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    }
     if (avatarEl) avatarEl.alt = data.name[lang];
     if (profilesTitleEl) profilesTitleEl.textContent = t.profilesTitle;
     if (contactTitleEl) contactTitleEl.textContent = t.contactTitle;
@@ -288,6 +294,19 @@
   document.getElementById('theme-toggle').addEventListener('click', function () {
     setTheme(currentTheme() === 'dark' ? 'light' : 'dark');
   });
+
+  var aboutToggleBtn = document.getElementById('about-toggle');
+  if (aboutToggleBtn) {
+    aboutToggleBtn.addEventListener('click', function () {
+      var aboutEl = document.getElementById('profile-about');
+      if (!aboutEl) return;
+      var willExpand = aboutEl.classList.contains('is-clamped');
+      aboutEl.classList.toggle('is-clamped', !willExpand);
+      var t = data.ui[currentLang()];
+      aboutToggleBtn.textContent = willExpand ? t.showLess : t.showMore;
+      aboutToggleBtn.setAttribute('aria-expanded', willExpand ? 'true' : 'false');
+    });
+  }
 
   var shareDialog = document.getElementById('share-dialog');
   document.getElementById('btn-share').addEventListener('click', function () {
