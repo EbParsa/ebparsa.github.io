@@ -214,6 +214,7 @@
     var nameEl = document.getElementById('profile-name');
     var headlineEl = document.getElementById('profile-headline');
     var locationEl = document.getElementById('profile-location');
+    var aboutEl = document.getElementById('profile-about');
     var avatarEl = document.getElementById('avatar');
     var profilesTitleEl = document.getElementById('profiles-heading');
     var contactTitleEl = document.getElementById('contact-heading');
@@ -228,6 +229,7 @@
     if (nameEl) nameEl.textContent = data.name[lang];
     if (headlineEl) headlineEl.textContent = data.headline[lang];
     if (locationEl) locationEl.textContent = data.location[lang];
+    if (aboutEl) aboutEl.textContent = data.about[lang];
     if (avatarEl) avatarEl.alt = data.name[lang];
     if (profilesTitleEl) profilesTitleEl.textContent = t.profilesTitle;
     if (contactTitleEl) contactTitleEl.textContent = t.contactTitle;

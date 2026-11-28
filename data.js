@@ -19,6 +19,10 @@ window.SITE_DATA = {
     en: 'Karaj, Iran',
     fa: 'کرج، ایران',
   },
+  about: {
+    en: '17-year-old builder and concept designer from Iran. I spend my time crafting robotics simulations, lightweight web tools, and full-stack apps from scratch—focused on clean code, minimal dependencies, and simple interfaces.',
+    fa: 'سازنده و طراح کانسپت ۱۷ ساله از ایران. وقتم را صرف ساخت شبیه‌سازی‌های رباتیک، ابزارهای سبک وب و اپلیکیشن‌های فول‌استک از صفر می‌کنم؛ با تمرکز بر کد تمیز، کمترین وابستگی و رابط‌های کاربری ساده.',
+  },
   ui: {
     en: {
       profilesTitle: 'Profiles',
