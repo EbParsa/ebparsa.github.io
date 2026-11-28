@@ -244,7 +244,14 @@ html[lang='fa'] body {
 }
 
 .about-block {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
   margin: 0 0 28px;
+}
+
+.about-block.is-expanded {
+  display: block;
 }
 
 .profile-about {
@@ -255,14 +262,19 @@ html[lang='fa'] body {
 }
 
 .profile-about.is-clamped {
-  display: -webkit-box;
-  -webkit-line-clamp: 1;
-  -webkit-box-orient: vertical;
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
   overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.about-block.is-expanded .profile-about {
+  display: inline;
 }
 
 .about-toggle {
-  margin-top: 4px;
+  flex-shrink: 0;
   padding: 0;
   border: 0;
   background: none;
@@ -271,6 +283,10 @@ html[lang='fa'] body {
   font-size: 13px;
   font-weight: 500;
   cursor: pointer;
+}
+
+.about-block.is-expanded .about-toggle {
+  margin-inline-start: 6px;
 }
 
 .about-toggle:hover {

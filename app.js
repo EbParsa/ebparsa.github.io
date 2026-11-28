@@ -302,6 +302,9 @@
       if (!aboutEl) return;
       var willExpand = aboutEl.classList.contains('is-clamped');
       aboutEl.classList.toggle('is-clamped', !willExpand);
+      if (aboutEl.parentElement) {
+        aboutEl.parentElement.classList.toggle('is-expanded', willExpand);
+      }
       var t = data.ui[currentLang()];
       aboutToggleBtn.textContent = willExpand ? t.showLess : t.showMore;
       aboutToggleBtn.setAttribute('aria-expanded', willExpand ? 'true' : 'false');
